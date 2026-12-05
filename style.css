@@ -1,0 +1,279 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8fa;
+    color: #333;
+}
+
+header {
+    background: #d94f87;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+nav {
+    background: #9e285b;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd6e5;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #ffe0eb, #fff0f5);
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #a52d60;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #d94f87;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.shop-btn:hover {
+    background: #a52d60;
+}
+
+section {
+    padding: 40px 6%;
+}
+
+.section-title {
+    text-align: center;
+    color: #b33268;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-image {
+    font-size: 65px;
+    background: #fff0f5;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: #d94f87;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #d94f87;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #a52d60;
+}
+
+.cart-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    gap: 10px;
+}
+
+.cart-item h4 {
+    margin-bottom: 8px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-controls button {
+    padding: 6px 12px;
+}
+
+.remove-btn {
+    background: #555;
+}
+
+.remove-btn:hover {
+    background: #222;
+}
+
+.cart-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.cart-summary h3 {
+    margin-bottom: 18px;
+    color: #a52d60;
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.cart-summary button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+}
+
+#checkout-btn:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    color: #777;
+}
+
+dialog {
+    margin: auto;
+    border: none;
+    border-radius: 12px;
+    padding: 30px;
+    width: min(90%, 420px);
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,0.6);
+}
+
+dialog h2 {
+    color: #b33268;
+    margin-bottom: 15px;
+}
+
+dialog p {
+    margin: 12px 0;
+}
+
+.demo-message {
+    background: #fff0f5;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    background: #9e285b;
+    color: white;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin-top: 8px;
+}
+
+@media (max-width: 700px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
